@@ -1,0 +1,35 @@
+/* MINIMAL CSS - Most styling is done by Bootstrap */
+
+/* 1. CUSTOM COLOR - Used throughout the site */
+:root {
+    --red-color: #ce1212;
+}
+
+/* 2. FIX IMAGES - Make them fit nicely in their containers */
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* 3. MENU ITEM IMAGES - Small square images next to menu items */
+.menu-item-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+}
+
+/* 4. CARD IMAGES - Images inside cards (chef photos, gallery) */
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+/* 5. GALLERY IMAGES - Photo gallery grid */
+.gallery-img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* That's it! Only 5 simple CSS rules. Everything else is Bootstrap! */
